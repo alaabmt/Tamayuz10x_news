@@ -1,0 +1,22 @@
+# Generated distribution archives
+/dist/
+*.zip
+# Local work and sensitive configuration
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.log
+/private/
+/drafts/
+/backups/
+**/__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
